@@ -17,7 +17,7 @@ const LECTURES_DATA = [
     },
     duration: '46 min',
     thumb: 'https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=900&q=85',
-    videoUrl: '/media/lecture-1.mp4'
+    videoUrl: 'https://www.youtube.com/embed/M7lc1UVf-VE'
   },
   {
     id: 'lec-2',
@@ -34,7 +34,7 @@ const LECTURES_DATA = [
     },
     duration: '52 min',
     thumb: 'https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=900&q=85',
-    videoUrl: '/media/lecture-2.mp4'
+    videoUrl: 'https://www.youtube.com/embed/M7lc1UVf-VE'
   },
   {
     id: 'lec-3',
@@ -51,7 +51,7 @@ const LECTURES_DATA = [
     },
     duration: '39 min',
     thumb: 'https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=900&q=85',
-    videoUrl: '/media/lecture-3.mp4'
+    videoUrl: 'https://www.youtube.com/embed/M7lc1UVf-VE'
   }
 ]
 
@@ -113,12 +113,13 @@ export default function Lectures() {
                 <h3>{tx(playingLecture.title)}</h3>
                 <button type="button" className="lec-close" onClick={() => setPlayingLecture(null)} aria-label={t('lec_close_aria')}>✕</button>
               </div>
-              <video
-                src={playingLecture.videoUrl}
-                poster={playingLecture.thumb}
-                controls
-                autoPlay
+              <iframe
+                src={playingLecture.videoUrl + '?autoplay=1&rel=0'}
+                title={tx(playingLecture.title)}
                 className="lec-video"
+                style={{ height: 460, border: 0, width: '100%' }}
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowFullScreen
               />
             </div>
           </div>
