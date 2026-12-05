@@ -26,7 +26,6 @@ export default function Stats() {
         <div className="stat-grid">
           {items.map(([n, k]) => <div key={k}><Counter end={n} /><span>{t(k)}</span></div>)}
         </div>
-        <small className="muted center">{t('demo_note')}</small>
       </div>
     </section>
   )
