@@ -17,7 +17,7 @@ const LECTURES_DATA = [
     },
     duration: '46 min',
     thumb: 'https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=900&q=85',
-    videoUrl: 'https://www.youtube.com/embed/M7lc1UVf-VE'
+    videoUrl: 'https://www.youtube.com/embed/KWgnspCYj-8'
   },
   {
     id: 'lec-2',
@@ -34,7 +34,7 @@ const LECTURES_DATA = [
     },
     duration: '52 min',
     thumb: 'https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=900&q=85',
-    videoUrl: 'https://www.youtube.com/embed/M7lc1UVf-VE'
+    videoUrl: 'https://www.youtube.com/embed/FYk1XgHJ9bw'
   },
   {
     id: 'lec-3',
@@ -51,7 +51,7 @@ const LECTURES_DATA = [
     },
     duration: '39 min',
     thumb: 'https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=900&q=85',
-    videoUrl: 'https://www.youtube.com/embed/M7lc1UVf-VE'
+    videoUrl: 'https://www.youtube.com/embed/BDJo9lv2VzQ'
   }
 ]
 
