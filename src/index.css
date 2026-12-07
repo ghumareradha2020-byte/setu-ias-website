@@ -1,3 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
 /* ===== SETU - Blog Sarkhi Animation ===== */
 
 /* 1. Page load la halu-halu var yene */
@@ -51,4 +55,4 @@ button:active {
 /* 7. Mobile var animation band - jenekarun site slow honar nahi */
 @media (prefers-reduced-motion: reduce) {
     * { animation: none !important; transition: none !important; }
-}  index.css
+}
